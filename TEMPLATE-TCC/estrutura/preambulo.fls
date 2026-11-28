@@ -1,9 +1,9 @@
-PWD /home/fernandav/Documentos/TCC/TEMPLATE_TCC_IFPI___Monografia__3_/estrutura
+PWD /home/fernandav/Documentos/TCC/TEMPLATE-TCC/estrutura
 INPUT /etc/texmf/web2c/texmf.cnf
 INPUT /usr/share/texmf/web2c/texmf.cnf
 INPUT /usr/share/texlive/texmf-dist/web2c/texmf.cnf
 INPUT /var/lib/texmf/web2c/pdftex/pdflatex.fmt
-INPUT /home/fernandav/Documentos/TCC/TEMPLATE_TCC_IFPI___Monografia__3_/estrutura/preambulo.tex
+INPUT /home/fernandav/Documentos/TCC/TEMPLATE-TCC/estrutura/preambulo.tex
 OUTPUT preambulo.log
 INPUT /usr/share/texlive/texmf-dist/tex/latex/abntex2/abntex2.cls
 INPUT /usr/share/texlive/texmf-dist/tex/latex/abntex2/abntex2.cls

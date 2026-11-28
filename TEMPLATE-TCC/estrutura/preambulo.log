@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.8.6)  31 AUG 2026 14:39
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.8.6)  9 NOV 2026 15:03
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**/home/fernandav/Documentos/TCC/TEMPLATE_TCC_IFPI___Monografia__3_/estrutura/preambulo.tex
-(/home/fernandav/Documentos/TCC/TEMPLATE_TCC_IFPI___Monografia__3_/estrutura/preambulo.tex
+**/home/fernandav/Documentos/TCC/TEMPLATE-TCC/estrutura/preambulo.tex
+(/home/fernandav/Documentos/TCC/TEMPLATE-TCC/estrutura/preambulo.tex
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
 (/usr/share/texlive/texmf-dist/tex/latex/abntex2/abntex2.cls
@@ -556,20 +556,20 @@ Type X to quit or <RETURN> to proceed,
 or enter new name. (Default extension: tex)
 
 Enter file name: 
-/home/fernandav/Documentos/TCC/TEMPLATE_TCC_IFPI___Monografia__3_/estrutura/preambulo.tex:24: Emergency stop.
+/home/fernandav/Documentos/TCC/TEMPLATE-TCC/estrutura/preambulo.tex:26: Emergency stop.
 <read *> 
          
-l.24 \input{configuracoes/tipografia}
+l.26 \input{configuracoes/tipografia}
                                      ^^M
 *** (cannot \read from terminal in nonstop modes)
 
  
 Here is how much of TeX's memory you used:
  13197 strings out of 476162
- 208178 string characters out of 5794815
+ 208112 string characters out of 5794815
  1923975 words of memory out of 5000000
  35109 multiletter control sequences out of 15000+600000
  558667 words of font info for 38 fonts, out of 8000000 for 9000
  16 hyphenation exceptions out of 8191
- 99i,1n,107p,332b,103s stack positions out of 10000i,1000n,20000p,200000b,200000s
-/home/fernandav/Documentos/TCC/TEMPLATE_TCC_IFPI___Monografia__3_/estrutura/preambulo.tex:24:  ==> Fatal error occurred, no output PDF file produced!
+ 99i,1n,107p,310b,103s stack positions out of 10000i,1000n,20000p,200000b,200000s
+/home/fernandav/Documentos/TCC/TEMPLATE-TCC/estrutura/preambulo.tex:26:  ==> Fatal error occurred, no output PDF file produced!

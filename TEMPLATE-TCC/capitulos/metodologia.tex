@@ -6,33 +6,234 @@
 
 \textcolor{red}{*antes dos outros tópicos, vc faz um textinho explicando em quê consiste sua metodologia e coloca um fluxograma com as etapas da pesquisa}
 
-% Este capítulo apresenta os procedimentos metodológicos empregados na realização da pesquisa, no desenvolvimento e na avaliação da solução implementada.
-
-% \section{MODALIDADE E ABORDAGEM DA PESQUISA}
-% \label{sec:pesquisa}
 
 
 
 \section{LEVANTAMENTO DE REQUISITOS} \label{sec:levantamento_requisitos}
 
-\subsection{Características Do Público Alvo}
 
-\subsection{Coleta De Dados}
 
-\textcolor{red}{*resultados do levantamento de requisitos (mencionar os apêndices e inserir tabelas com as respostas/gráficos de respostas obtidos)}
+% \textcolor{red}{*resultados do levantamento de requisitos (mencionar os apêndices e inserir tabelas com as respostas/gráficos de respostas obtidos)}
+
+
 
 
 O levantamento de requisitos é uma ação fundamental no processo de engenharia de requisitos, ocorrendo principalmente na entre as atividades de comunicação com o cliente e a modelagem do sistema \cite{pressman2011}. 
 
 A etapa de levantamento consiste em identificar o problema, compreender as reais necessidades e expectativas dos diversos \textit{stakeholders} (clientes, usuários finais, gerentes e equipes técnicas) e definir o que o software deve fazer. Ela é fundamental porque estabelece a base entre as necessidades do cliente e a modelagem técnica do sistema, previnindo falhas de comunicação e garantindo que o produto final atenda às expectativas do usuário \cite{pressman2011}.
 
+\subsection{Características Do Público Alvo}
+
 Neste trabalho, essa etapa teve como objetivo identificar as necessidades e preferências de jogadores e desenvolvedores de jogos digitais, com o intuito de definir os requisitos de interface da plataforma proposta.
 
-Para a coleta de dados, foram elaborados dois questionários on-line, utilizando o Google Forms\footnote{\url{https://docs.google.com/forms/u/0/}}, destinados a públicos distintos: jogadores e desenvolvedores de jogos digitais. A utilização de instrumentos separados permitiu abordar as necessidades específicas de cada perfil de usuário.
+
+\begin{itemize}
+    \item \textbf{Jogadores:} 
+    % usuários que interagem com a plataforma para enviar informações sobre jogos, podendo acompanhar o status de seus feedbacks e receber respostas dos desenvolvedores.
+    
+    \item \textbf{Desenvolvedores:} 
+    % usuários que interagem com a plataforma para gerenciar os feedbacks recebidos sobre seus jogos, podendo responder aos feedbacks, atualizar seu status e analisar métricas relacionadas.
+\end{itemize}
+
+\subsection{Coleta De Dados}
+
+Para a coleta de dados, foram elaborados dois questionários on-line, utilizando o Google Forms\footnote{\url{https://docs.google.com/forms/u/0/}}, destinados a públicos distintos: jogadores e desenvolvedores de jogos digitais. A utilização de instrumentos separados permitiu abordar as necessidades específicas de cada perfil de usuário. Os questionários utilizados encontram-se disponíveis nos Apêndices \ref{apendice:quest_jogadores} e \ref{apendice:quest_desenvolvedores}, respectivamente.
 
 Os questionários ficaram disponíveis para resposta durante 14 dias, no período de 22/09 a 06/10. Ao final desse período, foram obtidas 11 respostas de jogadores e 7 respostas de desenvolvedores, totalizando 18 participantes.
 
-Os instrumentos utilizados na coleta de dados, correspondentes aos questionários destinados aos jogadores e aos desenvolvedores, encontram-se disponibilizados na seção de apêndices deste trabalho.
+% \subsubsection{Questionário com desenvolvedores}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Principais dificuldades relatadas pelos desenvolvedores na organização de feedbacks}
+%     \label{fig:dev-dificuldades}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-devs/image1.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Formato preferido pelos desenvolvedores para visualizar o volume de feedbacks recebidos}
+%     \label{fig:dev-formato}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-devs/image2.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Modelo de desenvolvimento adotado pelos respondentes: independente ou em estúdio}
+%     \label{fig:dev-modelo}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-devs/image3.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Facilidade de identificar feedbacks prioritários em meio aos comentários gerais, em escala de 1 a 5}
+%     \label{fig:dev-priorizacao}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-devs/image4.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Ocorrência de feedbacks importantes desconsiderados por terem se perdido entre outros comentários}
+%     \label{fig:dev-feedbacks-perdidos}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-devs/image5.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Canais utilizados atualmente pelos desenvolvedores para coletar feedback dos jogadores}
+%     \label{fig:dev-canais}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-devs/image6.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Interesse dos desenvolvedores em responder publicamente aos feedbacks, informando o status de cada um}
+%     \label{fig:dev-respostas}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-devs/image7.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Dispositivo preferido pelos desenvolvedores para gerenciar os feedbacks recebidos}
+%     \label{fig:dev-dispositivos}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-devs/image8.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Tamanho da equipe envolvida no desenvolvimento dos jogos}
+%     \label{fig:dev-equipe}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-devs/image9.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Tipos de categorização de feedback considerados mais úteis pelos desenvolvedores}
+%     \label{fig:dev-categorizacao}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-devs/image10.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+
+% \subsubsection{Questionário com jogadores}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Principais frustrações dos jogadores ao tentar fornecer feedback sobre um jogo}
+%     \label{fig:jog-frustracoes}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-jogadores/image1.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Interesse dos jogadores em acompanhar se sua sugestão foi lida ou implementada}
+%     \label{fig:jog-acompanhamento}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-jogadores/image2.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Frequência com que os respondentes jogam jogos digitais}
+%     \label{fig:jog-frequencia}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-jogadores/image3.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Dispositivos utilizados pelos jogadores para acessar plataformas e comunidades de jogos}
+%     \label{fig:jog-dispositivos}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-jogadores/image4.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Preferência dos jogadores quanto ao formato do formulário de envio de feedback}
+%     \label{fig:jog-formulario}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-jogadores/image5.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Autodeclaração de dificuldades visuais, motoras ou de leitura que afetam o uso de sites e aplicativos}
+%     \label{fig:jog-acessibilidade}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-jogadores/image6.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Principais motivos dos jogadores para fornecer feedback sobre um jogo}
+%     \label{fig:jog-motivos}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-jogadores/image7.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Espaços em que os jogadores costumam compartilhar sua opinião sobre jogos}
+%     \label{fig:jog-espacos}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-jogadores/image8.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Aspectos considerados mais importantes pelos jogadores ao navegar em um site novo}
+%     \label{fig:jog-navegacao}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-jogadores/image9.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Proporção de jogadores que já deixaram feedback, crítica ou sugestão sobre um jogo}
+%     \label{fig:jog-experiencia}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-jogadores/image10.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
+
+% \begin{figure}[H]
+%     \centering
+%     \caption{Tipos de feedback que os jogadores mais gostariam de registrar}
+%     \label{fig:jog-tipos}
+%     \includegraphics[width=0.75\textwidth]{imagens/resp-jogadores/image11.png}
+%     \par\vspace{0.1cm}
+%     {\small Fonte: Elaborado pela autora (2026).}
+% \end{figure}
 
 
 \subsection{Lista De Requisitos}
@@ -64,7 +265,7 @@ Os instrumentos utilizados na coleta de dados, correspondentes aos questionário
 % \hline
 % \end{tabular}
 % \label{tab:rf-desenvolvedor}
-% \legend{Fonte: Autora (2026).}
+% \legend{Fonte: Elaborado pela autora (2026).}
 % \end{table}
 
 % \begin{table}[H]
@@ -92,7 +293,7 @@ Os instrumentos utilizados na coleta de dados, correspondentes aos questionário
 % \hline
 % \end{tabular}
 % \label{tab:rf-jogador}
-% \legend{Fonte: Autora (2026).}
+% \legend{Fonte: Elaborado pela autora (2026).}
 % \end{table}
 
 
@@ -145,7 +346,7 @@ Os instrumentos utilizados na coleta de dados, correspondentes aos questionário
 % \hline
 % \end{tabular}
 % \label{tab:rf-desenvolvedor}
-% \legend{Fonte: Autora (2026).}
+% \legend{Fonte: Elaborado pela autora (2026).}
 % \end{table}
 
 % \begin{table}[H]
@@ -173,7 +374,7 @@ Os instrumentos utilizados na coleta de dados, correspondentes aos questionário
 % \hline
 % \end{tabular}
 % \label{tab:rf-jogador}
-% \legend{Fonte: Autora (2026).}
+% \legend{Fonte: Elaborado pela autora (2026).}
 % \end{table}
 
 
@@ -209,7 +410,7 @@ Os instrumentos utilizados na coleta de dados, correspondentes aos questionário
 % \hline
 % \end{tabular}
 % \label{tab:rnf-desenvolvedor}
-% \legend{Fonte: Autora (2026).}
+% \legend{Fonte: Elaborado pela autora (2026).}
 % \end{table}
 
 
@@ -222,7 +423,7 @@ Os instrumentos utilizados na coleta de dados, correspondentes aos questionário
 % \hline
 % \end{tabular}
 % \label{tab:rnf-desenvolvedor}
-% \legend{Fonte: Autora (2026).}
+% \legend{Fonte: Elaborado pela autora (2026).}
 % \end{table}
 
 % \subsection{Diagrama de Caso de Uso UML}
