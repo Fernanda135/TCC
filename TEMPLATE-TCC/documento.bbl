@@ -17,7 +17,7 @@ S{\~a}o Paulo, 2023. Dispon{\'\i}vel em: \url{https://www.abragames.org/uploads/
 
 \bibitem[Alves e Hostins 2019]{alves2019}
 \abntrefinfo{Alves e Hostins}{ALVES; HOSTINS}{2019}
-{ALVES, A.~G.; HOSTINS, R. C.~L. Elabora{\c{c}}{\~a}o conceitual por meio da cria{\c{c}}{\~a}o colaborativa e coletiva de jogos digitais na perspectiva da educa{\c{c}}{\~a}o inclusiva.
+{ALVES, A.~G.; HOSTINS, R. C.~L. Elabora{\c{c}}{\~a}o conceitteual por meio da cria{\c{c}}{\~a}o colaborativa e coletiva de jogos digitais na perspectiva da educa{\c{c}}{\~a}o inclusiva.
 \textbf{Revista Brasileira de Educa{\c{c}}{\~a}o Especial}, v.~25, n.~4, p. 709--728, 2019.
 Dispon{\'\i}vel em: \url{https://www.scielo.br/j/rbee/a/T93Xyy6FGF4CX7TqGLdxSQP/}. Acesso em: 28 out. 2026.}
 
@@ -46,6 +46,11 @@ Monografia (Trabalho de Conclusão de Curso (Bacharelado em Ciência da Computa�
 {{NEWZOO}. \textbf{2025 Newzoo Global Games Market Report}.
 [S.l.], 2025. Dispon{\'\i}vel em: \url{https://investgame.net/wp-content/uploads/2025/09/2025\_Newzoo\_Free\_Global\_Games\_Market\_Report.pdf}. Acesso em: 13 out. 2026.}
 
+\bibitem[{NEXT.JS} 2026]{nextjs2026}
+\abntrefinfo{{NEXT.JS}}{{NEXT.JS}}{2026}
+{{NEXT.JS}. \textbf{Next.js: the React framework for the web}. 2026.
+Dispon{\'\i}vel em: \url{https://nextjs.org/}. Acesso em: 21 dez. 2026.}
+
 \bibitem[Nielsen 1993]{nielsen1993}
 \abntrefinfo{Nielsen}{NIELSEN}{1993}
 {NIELSEN, J. \textbf{Usability Engineering}. San Diego, CA: Morgan Kaufmann / Academic Press, 1993.}
@@ -59,6 +64,16 @@ Dispon{\'\i}vel em: \url{https://www.nngroup.com/articles/definition-user-experi
 \abntrefinfo{Pressman}{PRESSMAN}{2011}
 {PRESSMAN, R.~S. \textbf{Engenharia de software: uma abordagem profissional}. 7. ed. Porto Alegre: AMGH, 2011.}
 
+\bibitem[{REACT} 2026]{react2026}
+\abntrefinfo{{REACT}}{{REACT}}{2026}
+{{REACT}. \textbf{React: the library for web and native user interfaces}. 2026.
+Dispon{\'\i}vel em: \url{https://react.dev/}. Acesso em: 21 dez. 2026.}
+
+\bibitem[{TAILWIND CSS} 2026]{tailwindcss2026}
+\abntrefinfo{{TAILWIND CSS}}{{TAILWIND CSS}}{2026}
+{{TAILWIND CSS}. \textbf{Tailwind CSS: rapidly build modern websites without ever leaving your HTML}. 2026.
+Dispon{\'\i}vel em: \url{https://tailwindcss.com/}. Acesso em: 21 dez. 2026.}
+
 \bibitem[Thominet 2018]{thominet2018}
 \abntrefinfo{Thominet}{THOMINET}{2018}
 {THOMINET, L. How to be open: User experience and technical communication in an emerging game development methodology.
@@ -70,6 +85,11 @@ Dispon{\'\i}vel em: \url{https://dl.acm.org/doi/10.1145/3231702.3231709}. Acesso
 {TONG, X. Understanding extended testing feedback: Positioning platforms as a key factor in independent game development.
 \textbf{Press Start}, Glasgow, v.~8, n.~2, p. 44--65, 2022.
 Dispon{\'\i}vel em: \url{https://press-start.gla.ac.uk/press-start/article/view/197}. Acesso em: 13 out. 2026.}
+
+\bibitem[{TYPESCRIPT} 2026]{typescript2026}
+\abntrefinfo{{TYPESCRIPT}}{{TYPESCRIPT}}{2026}
+{{TYPESCRIPT}. \textbf{TypeScript: JavaScript with syntax for types}. 2026.
+Dispon{\'\i}vel em: \url{https://www.typescriptlang.org/}. Acesso em: 21 dez. 2026.}
 
 \bibitem[Uchoa e Coutinho 2018]{uchoa2018}
 \abntrefinfo{Uchoa e Coutinho}{UCHOA; COUTINHO}{2018}

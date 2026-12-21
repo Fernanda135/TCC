@@ -37,18 +37,6 @@ O levantamento de requisitos é uma ação fundamental no processo de engenharia
 
 A etapa de levantamento consiste em identificar o problema, compreender as reais necessidades e expectativas dos diversos \textit{stakeholders} (clientes, usuários finais, gerentes e equipes técnicas) e definir o que o software deve fazer. Ela é fundamental porque estabelece a base entre as necessidades do cliente e a modelagem técnica do sistema, previnindo falhas de comunicação e garantindo que o produto final atenda às expectativas do usuário \cite{pressman2011}.
 
-\subsection{Características Do Público Alvo}
-
-Neste trabalho, essa etapa teve como objetivo identificar as necessidades e preferências de jogadores e desenvolvedores de jogos digitais, com o intuito de definir os requisitos de interface da plataforma proposta.
-
-
-\begin{itemize}
-    \item \textbf{Jogadores:} 
-    % usuários que interagem com a plataforma para enviar informações sobre jogos, podendo acompanhar o status de seus feedbacks e receber respostas dos desenvolvedores.
-    
-    \item \textbf{Desenvolvedores:} 
-    % usuários que interagem com a plataforma para gerenciar os feedbacks recebidos sobre seus jogos, podendo responder aos feedbacks, atualizar seu status e analisar métricas relacionadas.
-\end{itemize}
 
 \subsection{Coleta De Dados}
 
@@ -251,197 +239,74 @@ Os questionários ficaram disponíveis para resposta durante 14 dias, no períod
 % \end{figure}
 
 
-\subsection{Lista De Requisitos}
+\subsection{Lista de requisitos}
 
-% \subsection{Requisitos funcionais}
+\begin{table}[H]
+    \caption{Requisitos funcionais}
+\centering
+\small
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|c|>{\centering\arraybackslash}p{3.2cm}|p{7.5cm}|}
+\hline
+\textbf{ID} & \textbf{Requisito} & \textbf{Descrição} \\
+\hline
+RF01 & Cadastro de jogos & O sistema deve permitir que o desenvolvedor cadastre, altere e remova seus jogos na plataforma. \\
+\hline
+RF02 & Painel centralizado & O sistema deve reunir em um único painel todos os feedbacks recebidos de cada jogo cadastrado. \\
+\hline
+RF03 & Filtro por tipo & O sistema deve permitir que o desenvolvedor filtre os feedbacks por tipo. \\
+\hline
+RF04 & Visualização em cards & O sistema deve exibir os feedbacks em cards organizados por filtros. \\
+\hline
+RF05 & Envio de feedback & O sistema deve permitir que o jogador envie feedback vinculado a um jogo específico. \\
+\hline
+RF06 & Formulário simplificado & O sistema deve oferecer um formulário de envio curto por padrão, com campos opcionais expansíveis. \\
+\hline
+RF07 & Classificação do feedback & O sistema deve permitir que o jogador classifique o feedback por tipo. \\
+\hline
+RF08 & Busca de jogos & O sistema deve permitir que o jogador busque jogos pelo nome. \\
+\hline
+RF09 & Resposta do desenvolvedor & O sistema deve exibir ao jogador a resposta pública do desenvolvedor ao feedback enviado. \\
+\hline
+RF10 & Histórico de feedbacks & O sistema deve permitir que o jogador consulte a lista dos feedbacks que enviou. \\
+\hline
+\end{tabular}
+\label{tab:requisitos-funcionais}
+\legend{Fonte: Elaborado pela autora (2026).}
+\end{table}
 
-% \begin{table}[H]
-%     \caption{Requisitos funcionais do perfil desenvolvedor}
-% \centering
-% \small
-% \renewcommand{\arraystretch}{1.4}
-% \begin{tabular}{|c|>{\centering\arraybackslash}p{3.2cm}|p{7.5cm}|}
-% \hline
-% \textbf{ID} & \textbf{Requisito} & \textbf{Descrição} \\
-% \hline
-% RF01 & Cadastro de jogos & O sistema deve permitir que o desenvolvedor cadastre, altere e remova seus jogos na plataforma. \\
-% \hline
-% RF02 & Painel centralizado & O sistema deve reunir em um único painel todos os feedbacks recebidos de cada jogo cadastrado. \\
-% \hline
-% RF03 & Filtro por tipo & O sistema deve permitir que o desenvolvedor filtre os feedbacks por tipo. \\
-% \hline
-% RF04 & Filtro por urgência & O sistema deve permitir que o desenvolvedor filtre e ordene os feedbacks por nível de urgência. \\
-% \hline
-% RF05 & Resposta e status & O sistema deve permitir que o desenvolvedor responda publicamente ao feedback e atualize seu status (em análise, implementado ou recusado). \\
-% \hline
-% RF06 & Visualização em cards & O sistema deve exibir os feedbacks em cards organizados por categoria e urgência. \\
-% \hline
-% RF07 & Métricas e gráficos & O sistema deve exibir gráficos e métricas sobre os feedbacks. \\
-% \hline
-% \end{tabular}
-% \label{tab:rf-desenvolvedor}
-% \legend{Fonte: Elaborado pela autora (2026).}
-% \end{table}
-
-% \begin{table}[H]
-%     \caption{Requisitos funcionais do perfil jogador}
-% \centering
-% \small
-% \renewcommand{\arraystretch}{1.4}
-% \begin{tabular}{|c|>{\centering\arraybackslash}p{3.2cm}|p{7.5cm}|}
-% \hline
-% \textbf{ID} & \textbf{Requisito} & \textbf{Descrição} \\
-% \hline
-% RF08 & Envio de feedback & O sistema deve permitir que o jogador envie feedback vinculado a um jogo específico. \\
-% \hline
-% RF09 & Status do feedback & O sistema deve exibir ao jogador o status do feedback enviado (recebido, em análise, respondido ou implementado). \\
-% \hline
-% RF10 & Formulário simplificado & O sistema deve oferecer um formulário de envio curto por padrão, com campos opcionais expansíveis. \\
-% \hline
-% RF11 & Classificação do feedback & O sistema deve permitir que o jogador classifique o feedback por tipo. \\
-% \hline
-% RF12 & Busca de jogos & O sistema deve permitir que o jogador busque jogos pelo nome. \\
-% \hline
-% RF13 & Resposta do desenvolvedor & O sistema deve exibir ao jogador a resposta pública do desenvolvedor ao feedback enviado. \\
-% \hline
-% RF14 & Histórico de feedbacks & O sistema deve permitir que o jogador consulte a lista dos feedbacks que enviou. \\
-% \hline
-% \end{tabular}
-% \label{tab:rf-jogador}
-% \legend{Fonte: Elaborado pela autora (2026).}
-% \end{table}
-
-
-
-% \subsection{Requisitos não funcionais}
-
-% \begin{table}[H]
-%     \caption{Requisitos não funcionais comuns aos perfis jogador e desenvolvedor}
-% \centering
-% \small
-% \renewcommand{\arraystretch}{1.4}
-% \begin{tabular}{|c|>{\centering\arraybackslash}p{3.2cm}|p{7.5cm}|}
-% \hline
-% \textbf{ID} & \textbf{Requisito} & \textbf{Descrição} \\
-% \hline
-% RNF01 & Usabilidade e facilidade de aprendizado &
-% A interface deve permitir que os usuários compreendam sua organização, encontrem as funcionalidades e realizem as principais tarefas com facilidade. \\ 
-% \hline
-% RNF02 & Responsividade & A interface deve adaptar-se a diferentes tamanhos de tela, incluindo dispositivos móveis, tablets e computadores. \\ \hline
-% RNF03 & Acessibilidade &
-% A interface deve adotar recursos que favoreçam a acessibilidade, como contraste adequado, textos legíveis e elementos de interação identificáveis. \\ 
-% \hline
-% RNF04 & Consistência visual &
-% A interface deve manter padrões consistentes de cores, tipografia, ícones, botões e componentes ao longo das telas. \\ 
-% \hline
-% RNF05 & Organização da informação & A interface deve apresentar os feedbacks de maneira organizada, com categorias e informações visualmente diferenciadas para facilitar sua identificação. \\ ncionais}
-
-% \begin{table}[H]
-%     \caption{Requisitos funcionais do perfil desenvolvedor}
-% \centering
-% \small
-% \renewcommand{\arraystretch}{1.4}
-% \begin{tabular}{|c|>{\centering\arraybackslash}p{3.2cm}|p{7.5cm}|}
-% \hline
-% \textbf{ID} & \textbf{Requisito} & \textbf{Descrição} \\
-% \hline
-% RF01 & Cadastro de jogos & O sistema deve permitir que o desenvolvedor cadastre, altere e remova seus jogos na plataforma. \\
-% \hline
-% RF02 & Painel centralizado & O sistema deve reunir em um único painel todos os feedbacks recebidos de cada jogo cadastrado. \\
-% \hline
-% RF03 & Filtro por tipo & O sistema deve permitir que o desenvolvedor filtre os feedbacks por tipo. \\
-% \hline
-% RF04 & Filtro por urgência & O sistema deve permitir que o desenvolvedor filtre e ordene os feedbacks por nível de urgência. \\
-% \hline
-% RF05 & Resposta e status & O sistema deve permitir que o desenvolvedor responda publicamente ao feedback e atualize seu status (em análise, implementado ou recusado). \\
-% \hline
-% RF06 & Visualização em cards & O sistema deve exibir os feedbacks em cards organizados por categoria e urgência. \\
-% \hline
-% RF07 & Métricas e gráficos & O sistema deve exibir gráficos e métricas sobre os feedbacks. \\
-% \hline
-% \end{tabular}
-% \label{tab:rf-desenvolvedor}
-% \legend{Fonte: Elaborado pela autora (2026).}
-% \end{table}
-
-% \begin{table}[H]
-%     \caption{Requisitos funcionais do perfil jogador}
-% \centering
-% \small
-% \renewcommand{\arraystretch}{1.4}
-% \begin{tabular}{|c|>{\centering\arraybackslash}p{3.2cm}|p{7.5cm}|}
-% \hline
-% \textbf{ID} & \textbf{Requisito} & \textbf{Descrição} \\
-% \hline
-% RF08 & Envio de feedback & O sistema deve permitir que o jogador envie feedback vinculado a um jogo específico. \\
-% \hline
-% RF09 & Status do feedback & O sistema deve exibir ao jogador o status do feedback enviado (recebido, em análise, respondido ou implementado). \\
-% \hline
-% RF10 & Formulário simplificado & O sistema deve oferecer um formulário de envio curto por padrão, com campos opcionais expansíveis. \\
-% \hline
-% RF11 & Classificação do feedback & O sistema deve permitir que o jogador classifique o feedback por tipo. \\
-% \hline
-% RF12 & Busca de jogos & O sistema deve permitir que o jogador busque jogos pelo nome. \\
-% \hline
-% RF13 & Resposta do desenvolvedor & O sistema deve exibir ao jogador a resposta pública do desenvolvedor ao feedback enviado. \\
-% \hline
-% RF14 & Histórico de feedbacks & O sistema deve permitir que o jogador consulte a lista dos feedbacks que enviou. \\
-% \hline
-% \end{tabular}
-% \label{tab:rf-jogador}
-% \legend{Fonte: Elaborado pela autora (2026).}
-% \end{table}
+\begin{table}[H]
+    \caption{Requisitos não funcionais}
+\centering
+\small
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|c|>{\centering\arraybackslash}p{3.2cm}|p{7.5cm}|}
+\hline
+\textbf{ID} & \textbf{Requisito} & \textbf{Descrição} \\
+\hline
+RNF01 & Usabilidade e facilidade de aprendizado & A interface deve permitir que os usuários compreendam sua organização, encontrem as funcionalidades e realizem as principais tarefas com facilidade. \\
+\hline
+RNF02 & Responsividade & A interface deve adaptar-se a diferentes tamanhos de tela, incluindo dispositivos móveis e computadores. \\
+\hline
+RNF03 & Acessibilidade & A interface deve adotar recursos que favoreçam a acessibilidade, como contraste adequado entre cores e elementos de interação facilmente identificáveis. \\
+\hline
+RNF04 & Consistência visual & A interface deve manter padrões consistentes de cores, tipografia, ícones, botões e componentes ao longo das telas. \\
+\hline
+RNF05 & Organização da informação & A interface deve apresentar os feedbacks de maneira organizada, com categorias e informações visualmente diferenciadas para facilitar sua identificação. \\
+\hline
+RNF06 & Desempenho & A interface deve apresentar tempos de carregamento e transições entre telas adequados à utilização da plataforma. \\
+\hline
+RNF07 & Legibilidade & A interface deve apresentar textos, rótulos, mensagens e respostas aos feedbacks de forma clara e compreensível. \\
+\hline
+RNF08 & Eficiência de interação & A interface deve permitir que o jogador conclua o envio de um feedback em poucos passos, sem etapas desnecessárias. \\
+\hline
+\end{tabular}
+\label{tab:requisitos-nao-funcionais}
+\legend{Fonte: Elaborado pela autora (2026).}
+\end{table}
 
 
 
-% \subsection{Requisitos não funcionais}
-
-% \begin{table}[H]
-%     \caption{Requisitos não funcionais comuns aos perfis jogador e desenvolvedor}
-% \centering
-% \small
-% \renewcommand{\arraystretch}{1.4}
-% \begin{tabular}{|c|>{\centering\arraybackslash}p{3.2cm}|p{7.5cm}|}
-% \hline
-% \textbf{ID} & \textbf{Requisito} & \textbf{Descrição} \\
-% \hline
-% RNF01 & Usabilidade e facilidade de aprendizado &
-% A interface deve permitir que os usuários compreendam sua organização, encontrem as funcionalidades e realizem as principais tarefas com facilidade. \\ 
-% \hline
-% RNF02 & Responsividade & A interface deve adaptar-se a diferentes tamanhos de tela, incluindo dispositivos móveis, tablets e computadores. \\ \hline
-% RNF03 & Acessibilidade &
-% A interface deve adotar recursos que favoreçam a acessibilidade, como contraste adequado, textos legíveis e elementos de interação identificáveis. \\ 
-% \hline
-% RNF04 & Consistência visual &
-% A interface deve manter padrões consistentes de cores, tipografia, ícones, botões e componentes ao longo das telas. \\ 
-% \hline
-% RNF05 & Organização da informação & A interface deve apresentar os feedbacks de maneira organizada, com categorias e informações visualmente diferenciadas para facilitar sua identificação. \\ 
-% \hline
-% RNF06 & Desempenho & A interface deve apresentar tempos de carregamento e transições entre telas adequados à utilização da plataforma. \\ 
-% \hline
-% RNF07 & Legibilidade & A interface deve apresentar textos, rótulos, mensagens e informações sobre o status dos feedbacks de forma clara e compreensível. \\ 
-% \hline
-% RNF08 & Eficiência de interação & A interface deve permitir o envio de feedbacks com poucos passos, oferecendo um formulário conciso e a possibilidade de fornecer informações adicionais. \\ 
-% \hline
-% \end{tabular}
-% \label{tab:rnf-desenvolvedor}
-% \legend{Fonte: Elaborado pela autora (2026).}
-% \end{table}
-
-
-% \hline
-% RNF06 & Desempenho & A interface deve apresentar tempos de carregamento e transições entre telas adequados à utilização da plataforma. \\ 
-% \hline
-% RNF07 & Legibilidade & A interface deve apresentar textos, rótulos, mensagens e informações sobre o status dos feedbacks de forma clara e compreensível. \\ 
-% \hline
-% RNF08 & Eficiência de interação & A interface deve permitir o envio de feedbacks com poucos passos, oferecendo um formulário conciso e a possibilidade de fornecer informações adicionais. \\ 
-% \hline
-% \end{tabular}
-% \label{tab:rnf-desenvolvedor}
-% \legend{Fonte: Elaborado pela autora (2026).}
-% \end{table}
-
-% \subsection{Diagrama de Caso de Uso UML}
 
 
 
@@ -449,19 +314,96 @@ Os questionários ficaram disponíveis para resposta durante 14 dias, no períod
 \section{PROTÓTIPO INICIAL}
 \label{sec:prototipo}
 
-\textcolor{red}{*descrever a produção do protótipo e inserir interfaces, fazendo menção das diretrizes de ux e usabilidade adotadas, quais critérios foram atendidos...}
+% \textcolor{red}{*descrever a produção do protótipo e inserir interfaces, fazendo menção das diretrizes de ux e usabilidade adotadas, quais critérios foram atendidos...}
 
-O protótipo da interface foi elaborado na ferramenta Figma, que permite criar telas e conectá-las em fluxos de navegação interativos. A produção seguiu duas etapas: primeiro, protótipos de baixa fidelidade, para definir a estrutura das telas e a organização dos elementos; depois, protótipos de alta fidelidade, com identidade visual, cores, tipografia e componentes definidos
+O protótipo da interface foi elaborado na ferramenta Figma\footnote{\url{https://figma.com/}}, que permite criar telas, organizá-las em componentes reutilizáveis, definir estilos de cor e tipografia e conectar as telas em fluxos de navegação interativos. A escolha da ferramenta considerou a possibilidade de reunir, em um único arquivo, os esboços iniciais, as telas finais e a biblioteca de componentes, o que facilita a manutenção da consistência visual ao longo do projeto.
+
+A produção seguiu duas etapas sequenciais. Primeiro, foram elaborados protótipos de baixa fidelidade, voltados à definição da estrutura das telas e da organização dos elementos. Em seguida, foram elaborados protótipos de alta fidelidade, com identidade visual, cores, tipografia e componentes definidos. Essa divisão permitiu discutir a organização da informação antes de qualquer decisão estética, reduzindo retrabalho nas etapas seguintes.
+
+O conteúdo das telas foi definido a partir de duas fontes. A primeira foram os requisitos funcionais e não funcionais apresentados nas Tabelas \ref{tab:requisitos-funcionais} e \ref{tab:requisitos-nao-funcionais}, que determinaram quais funcionalidades cada tela deveria oferecer. \textcolor{red}{A segunda foi o modelo de dados da plataforma, que orientou quais informações seriam exibidas e solicitadas em cada tela, de modo que cada campo da interface correspondesse a um dado previsto no sistema.}
+
+Como a plataforma atende a dois perfis de usuário com necessidades distintas, o protótipo foi organizado em duas visões: a visão do jogador, voltada ao envio e ao acompanhamento de feedbacks, e a visão do desenvolvedor, que acrescenta o cadastro de jogos e o acompanhamento dos feedbacks recebidos. Para atender ao requisito de responsividade (RNF02), cada tela foi projetada em duas versões: desktop, com largura de 1440 pixels, e mobile, com largura de 390 pixels.
+
+\subsection{Protótipo de baixa fidelidade}
+
+O protótipo de baixa fidelidade teve como objetivo definir a estrutura das telas, a hierarquia das informações e a posição dos principais elementos de navegação, sem a interferência de cores, imagens ou conteúdo real. Por isso, os elementos foram representados apenas em tons de cinza: os textos foram substituídos por lorem ipsum ou por linhas, as imagens por áreas de preenchimento neutro e os ícones por formas simples.
+
+A produção ocorreu em dois níveis de detalhe. No primeiro, foram feitos rascunhos compostos apenas por caixas e linhas, para testar rapidamente a divisão de cada tela em áreas, como navegação, conteúdo principal e painel lateral. No segundo, foram elaborados wireframes da versão desktop com os componentes já identificáveis, como campos de formulário, botões, abas e cartões de publicação.
+
+Os wireframes foram agrupados em cinco áreas da plataforma: autenticação (login e cadastro), publicações, jogos, área pessoal e usuários. Como a maior parte das telas é comum aos dois perfis, as telas compartilhadas foram representadas uma única vez, e acrescentaram-se apenas as telas exclusivas do desenvolvedor, como o cadastro de jogos e o painel de acompanhamento dos feedbacks recebidos. Telas de estados alternativos, como mensagens de erro e listas vazias, foram deixadas para a etapa de alta fidelidade.
+
+\subsection{Protótipo de alta fidelidade}
+
+A partir dos wireframes, as telas foram refinadas com a identidade visual da plataforma. Antes do desenho das telas, foi construído um guia visual no próprio Figma, composto por três partes:
+
+\begin{itemize}
+    \item \textbf{Cores}: egistradas como variáveis, com valores para os temas claro e escuro. As variáveis foram nomeadas pela função que exercem na interface, como fundo, texto, marca, categorias de publicação e estados de sucesso e erro, e não pela cor em si.
+    
+    \item \textbf{Tipografia}: definida em um conjunto reduzido de estilos de texto, com a fonte Bricolage Grotesque para títulos e a fonte Manrope para textos e elementos de interface.
+    
+    \item \textbf{Componentes}: elementos que se repetem nas telas, como botões, campos de formulário, etiquetas de categoria, cartões de publicação, comentários, menus de navegação e modais, foram transformados em componentes reutilizáveis. Os ícones foram padronizados com a biblioteca Lucide.
+\end{itemize}
+
+Com o guia definido, as telas foram montadas a partir dos componentes, de modo que uma alteração em um componente se refletisse em todas as telas que o utilizam. Esse procedimento foi adotado para atender ao requisito de consistência visual (RNF04).
+
+Além das telas principais de cada fluxo, foram projetados os estados alternativos da interface: mensagens de erro em formulários, listas vazias, ausência de resultados de busca e modais de confirmação antes de ações irreversíveis, como a exclusão de publicações e de jogos.
+
+Por fim, as telas foram conectadas no modo de prototipação do Figma, formando quatro fluxos de navegação: visão do jogador em desktop, visão do jogador em mobile, visão do desenvolvedor em desktop e visão do desenvolvedor em mobile. Cada fluxo parte da tela de login e permite percorrer as principais tarefas da plataforma, como publicar um feedback, consultar um jogo e, no caso do desenvolvedor, cadastrar um jogo e acompanhar os feedbacks recebidos. 
 
 \section{TECNOLOGIAS DO FRONT-END}
 \label{sec:tecnologias}
 
+\section{TECNOLOGIAS DO FRONT-END}
+
+% O protótipo de alta fidelidade foi implementado como uma aplicação web utilizando React, Next.js, TypeScript e Tailwind CSS, com apoio das bibliotecas shadcn/ui e Lucide React. As tecnologias foram escolhidas por se complementarem na construção de interfaces: o React estrutura a interface em componentes, o Next.js organiza a aplicação, o TypeScript acrescenta verificação de tipos ao código, o Tailwind CSS cuida da estilização e as bibliotecas complementares fornecem componentes e ícones. A seguir, cada uma delas é descrita.
+
+\subsection{React}
+
+O React é uma biblioteca para a construção de interfaces de usuário, que permite montar telas e páginas completas a partir de peças isoladas chamadas componentes. Cada componente recebe dados e retorna o que deve aparecer na tela, e a interface é atualizada quando esses dados mudam. Essa organização favorece a reutilização, o que é útil em uma plataforma com telas que repetem elementos, como cartões de feedback, formulários e listas \cite{react2026}.
+
+\subsection{Next.js}
+
+O React é uma biblioteca e não define como tratar roteamento ou busca de dados \cite{react2026}. O Next.js é um \textit{framework} construído sobre o React que oferece essas funcionalidades adicionais e otimizações, além de configurar automaticamente ferramentas de mais baixo nível, como compiladores e empacotadores. Com isso, o desenvolvimento pode se concentrar nas telas e nos fluxos de navegação da plataforma \cite{nextjs2026}.
+
+\subsection{TypeScript} 
+
+O TypeScript é uma linguagem fortemente tipada que se baseia em JavaScript. Por ser um superconjunto do JavaScript, adiciona verificação de tipos em tempo de compilação, o que permite detectar erros que, em JavaScript, só seriam percebidos durante a execução. Após a compilação, as anotações de tipo são removidas e o resultado é JavaScript comum \cite{typescript2026}. Neste trabalho, a tipagem contribui para a robustez e a manutenibilidade do código.
+
+\subsection{Tailwind CSS} 
+
+O Tailwind CSS é um \textit{framework} CSS orientado a classes utilitárias, como \texttt{flex}, \texttt{pt-4} e \texttt{text-center}, que são combinadas diretamente na marcação para construir o design. Em vez de oferecer componentes pré-definidos, fornece classes de baixo nível para a criação de designs personalizados \cite{tailwindcss2026}. Essa abordagem permite estilizar a interface de forma ágil e padronizada, mantendo o visual definido no protótipo do Figma.
+
+% \textbf{shadcn/ui.} O shadcn/ui não é uma biblioteca de componentes instalada como dependência: é uma coleção de componentes reutilizáveis, construídos com Radix UI e Tailwind CSS, cujo código é copiado para o projeto e pode ser editado livremente \cite{shadcn}. Essa abordagem permitiu adaptar os componentes ao visual definido no protótipo do Figma.
+
+% \textbf{Lucide React.} O Lucide é uma biblioteca de ícones de código aberto, com mais de mil arquivos vetoriais (SVG), que oferece pacotes oficiais para diferentes ambientes, entre eles o React \cite{lucide}. Neste trabalho, foi utilizada para os ícones da interface, mantendo um estilo visual consistente.
+
+% O Quadro~\ref{quad:tecnologias} resume o papel de cada tecnologia no projeto.
+
+% \begin{table}[htb]
+% \caption{Tecnologias utilizadas no desenvolvimento do front-end}
+% \label{quad:tecnologias}
+% \centering
+% \small
+% \renewcommand{\arraystretch}{1.4}
+% \begin{tabular}{|>{\centering\arraybackslash}p{3.2cm}|p{10cm}|}
+% \hline
+% \textbf{Tecnologia} & \textbf{Função no projeto} \\ \hline
+% React & Construção da interface por meio de componentes reutilizáveis \\ \hline
+% Next.js & Estruturação da aplicação, roteamento e otimizações \\ \hline
+% TypeScript & Tipagem estática e redução de erros no código \\ \hline
+% Tailwind CSS & Estilização da interface com classes utilitárias \\ \hline
+% shadcn/ui & Componentes reutilizáveis, adaptáveis ao visual do projeto \\ \hline
+% Lucide React & Ícones vetoriais para a interface \\ \hline
+% \end{tabular}
+% \legend{Fonte: Elaborado pela autora (2026).}
+% \end{table}
+
 \section{VALIDAÇÃO DAS INTERFACES}
 \label{sec:validacao}
 
-\textcolor{red}{*definir o conceito dos métodos usados, por exemplo o método de análise de tarefas (o que se trata e como funciona)
-*definir quais tarefas foram definidas e como foram aplicadas
-*resultado da validação em tabela, quadro ou gráfico}
+% \textcolor{red}{*definir o conceito dos métodos usados, por exemplo o método de análise de tarefas (o que se trata e como funciona)
+% *definir quais tarefas foram definidas e como foram aplicadas
+% *resultado da validação em tabela, quadro ou gráfico}
 
 % \section{TESTES E AVALIAÇÃO DO SISTEMA}
 % \label{sec:avaliacao}
