@@ -353,50 +353,47 @@ Por fim, as telas foram conectadas no modo de prototipação do Figma, formando 
 \section{TECNOLOGIAS DO FRONT-END}
 \label{sec:tecnologias}
 
-\section{TECNOLOGIAS DO FRONT-END}
 
-% O protótipo de alta fidelidade foi implementado como uma aplicação web utilizando React, Next.js, TypeScript e Tailwind CSS, com apoio das bibliotecas shadcn/ui e Lucide React. As tecnologias foram escolhidas por se complementarem na construção de interfaces: o React estrutura a interface em componentes, o Next.js organiza a aplicação, o TypeScript acrescenta verificação de tipos ao código, o Tailwind CSS cuida da estilização e as bibliotecas complementares fornecem componentes e ícones. A seguir, cada uma delas é descrita.
-
+O protótipo de alta fidelidade foi implementado como uma aplicação web com React, Next.js, TypeScript e Tailwind CSS, com o apoio das bibliotecas Lucide React, para ícones, e Sonner, para notificações. As tecnologias foram escolhidas por se complementarem na construção de interfaces: o React estrutura a interface em componentes, o Next.js organiza a aplicação, o TypeScript acrescenta verificação de tipos ao código, o Tailwind CSS cuida da estilização e as bibliotecas complementares fornecem componentes e ícones. A Tabela~\ref{tab:tecnologias} resume a função de cada tecnologia, descrita nas subseções seguintes.
+ 
+\begin{table}[H]
+\caption{Tecnologias utilizadas no desenvolvimento do front-end}
+\label{tab:tecnologias}
+\centering
+\small
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|>{\centering\arraybackslash}p{3cm}|c|p{8.2cm}|}
+\hline
+\textbf{Tecnologia} & \textbf{Versão} & \textbf{Função no projeto} \\ \hline
+React & 19.3.1 & Construção da interface em componentes reutilizáveis \\ \hline
+Next.js & 16.5.3 & Estrutura da aplicação, rotas e otimização de imagens e fontes \\ \hline
+TypeScript & 5.9.3 & Verificação estática de tipos \\ \hline
+Tailwind CSS & 4.3.3 & Estilização, responsividade e temas claro e escuro \\ \hline
+Lucide React & 1.94.0 & Ícones da interface \\ \hline
+Sonner & 2.0.8 & Notificações sobre o resultado das ações \\ \hline
+\end{tabular}
+\legend{Fonte: Elaborado pela autora (2026).}
+\end{table}
+ 
 \subsection{React}
-
-O React é uma biblioteca para a construção de interfaces de usuário, que permite montar telas e páginas completas a partir de peças isoladas chamadas componentes. Cada componente recebe dados e retorna o que deve aparecer na tela, e a interface é atualizada quando esses dados mudam. Essa organização favorece a reutilização, o que é útil em uma plataforma com telas que repetem elementos, como cartões de feedback, formulários e listas \cite{react2026}.
-
+ 
+O React é uma biblioteca para a construção de interfaces de usuário a partir de componentes, peças isoladas que podem ser combinadas para formar telas e páginas completas \cite{react2026}. Neste trabalho, os componentes definidos no guia visual do Figma, como botões, campos de formulário, etiquetas de categoria e cartões de publicação, foram implementados como componentes React. O cartão de publicação, por exemplo, é o mesmo na tela inicial e nas demais listas de publicações, o que contribui para o requisito de consistência visual (RNF04).
+ 
 \subsection{Next.js}
-
-O React é uma biblioteca e não define como tratar roteamento ou busca de dados \cite{react2026}. O Next.js é um \textit{framework} construído sobre o React que oferece essas funcionalidades adicionais e otimizações, além de configurar automaticamente ferramentas de mais baixo nível, como compiladores e empacotadores. Com isso, o desenvolvimento pode se concentrar nas telas e nos fluxos de navegação da plataforma \cite{nextjs2026}.
-
-\subsection{TypeScript} 
-
-O TypeScript é uma linguagem fortemente tipada que se baseia em JavaScript. Por ser um superconjunto do JavaScript, adiciona verificação de tipos em tempo de compilação, o que permite detectar erros que, em JavaScript, só seriam percebidos durante a execução. Após a compilação, as anotações de tipo são removidas e o resultado é JavaScript comum \cite{typescript2026}. Neste trabalho, a tipagem contribui para a robustez e a manutenibilidade do código.
-
-\subsection{Tailwind CSS} 
-
-O Tailwind CSS é um \textit{framework} CSS orientado a classes utilitárias, como \texttt{flex}, \texttt{pt-4} e \texttt{text-center}, que são combinadas diretamente na marcação para construir o design. Em vez de oferecer componentes pré-definidos, fornece classes de baixo nível para a criação de designs personalizados \cite{tailwindcss2026}. Essa abordagem permite estilizar a interface de forma ágil e padronizada, mantendo o visual definido no protótipo do Figma.
-
-% \textbf{shadcn/ui.} O shadcn/ui não é uma biblioteca de componentes instalada como dependência: é uma coleção de componentes reutilizáveis, construídos com Radix UI e Tailwind CSS, cujo código é copiado para o projeto e pode ser editado livremente \cite{shadcn}. Essa abordagem permitiu adaptar os componentes ao visual definido no protótipo do Figma.
-
-% \textbf{Lucide React.} O Lucide é uma biblioteca de ícones de código aberto, com mais de mil arquivos vetoriais (SVG), que oferece pacotes oficiais para diferentes ambientes, entre eles o React \cite{lucide}. Neste trabalho, foi utilizada para os ícones da interface, mantendo um estilo visual consistente.
-
-% O Quadro~\ref{quad:tecnologias} resume o papel de cada tecnologia no projeto.
-
-% \begin{table}[htb]
-% \caption{Tecnologias utilizadas no desenvolvimento do front-end}
-% \label{quad:tecnologias}
-% \centering
-% \small
-% \renewcommand{\arraystretch}{1.4}
-% \begin{tabular}{|>{\centering\arraybackslash}p{3.2cm}|p{10cm}|}
-% \hline
-% \textbf{Tecnologia} & \textbf{Função no projeto} \\ \hline
-% React & Construção da interface por meio de componentes reutilizáveis \\ \hline
-% Next.js & Estruturação da aplicação, roteamento e otimizações \\ \hline
-% TypeScript & Tipagem estática e redução de erros no código \\ \hline
-% Tailwind CSS & Estilização da interface com classes utilitárias \\ \hline
-% shadcn/ui & Componentes reutilizáveis, adaptáveis ao visual do projeto \\ \hline
-% Lucide React & Ícones vetoriais para a interface \\ \hline
-% \end{tabular}
-% \legend{Fonte: Elaborado pela autora (2026).}
-% \end{table}
+ 
+O Next.js é um \textit{framework} baseado em React que acrescenta recursos e otimizações para aplicações web e configura automaticamente ferramentas de mais baixo nível, como empacotadores e compiladores \cite{nextjs2026}. Neste trabalho, foi utilizado o App Router, sistema em que as rotas são definidas pela estrutura de pastas do projeto. Com ele, foram organizadas as telas de autenticação, publicações, jogos, desenvolvedores e perfil. Também foram utilizados os recursos do \textit{framework} para o carregamento de imagens e fontes e para o processamento dos formulários.
+ 
+\subsection{TypeScript}
+ 
+O TypeScript é uma linguagem de programação fortemente tipada, construída sobre o JavaScript. A verificação de tipos aponta erros antes da execução do código, que é então convertido em JavaScript \cite{typescript2026}. Neste trabalho, todo o código dos componentes e das telas foi escrito em TypeScript, com o modo estrito de verificação ativado. Os tipos descrevem as principais entidades da plataforma, como jogos, usuários e publicações, de modo que o uso incorreto desses dados é apontado ainda durante o desenvolvimento.
+ 
+\subsection{Tailwind CSS}
+ 
+O Tailwind CSS é um \textit{framework} CSS baseado em classes utilitárias, como \texttt{flex}, \texttt{pt-4} e \texttt{text-center}, combinadas diretamente na marcação para compor o visual da interface \cite{tailwindcss2026}. Neste trabalho, as cores do guia visual foram registradas como variáveis de tema, com valores para os temas claro e escuro, e aplicadas por meio dessas classes. Os prefixos responsivos do \textit{framework} foram utilizados para adaptar as telas a computadores e dispositivos móveis, conforme o requisito de responsividade (RNF02).
+ 
+\subsection{Bibliotecas complementares}
+ 
+Duas bibliotecas complementam a interface. O Lucide é uma biblioteca de ícones vetoriais de código aberto, cujo pacote para React disponibiliza cada ícone como um componente \cite{lucide2026}. Seu uso mantém, na implementação, os mesmos ícones adotados no protótipo do Figma. O Sonner é um componente de notificações para React \cite{sonner2026}, utilizado para informar ao usuário o resultado de ações realizadas na plataforma.
 
 \section{VALIDAÇÃO DAS INTERFACES}
 \label{sec:validacao}
